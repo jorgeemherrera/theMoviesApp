@@ -35,7 +35,7 @@
     "@types/jasmine": "~7.0.0",
     "@types/node": "^26.6.6",
     "angular-eslint": "22.6.0",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "jasmine-core": "~7.0.2",
     "json-server": "^1.0.0-beta.15",
     "karma": "~6.4.4",
@@ -44,7 +44,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "^2.3.0",
     "typescript": "~7.0.2",
-    "typescript-eslint": "8.72.2"
+    "typescript-eslint": "8.75.0"
   },
   "overrides": {
     "webpack-dev-server": "^6.0.0"
